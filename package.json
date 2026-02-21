@@ -1,0 +1,27 @@
+{
+    "scripts": {
+        "start": "parcel index.html",
+        "build": "parcel build index.html"
+    },
+    "name": "goit-js-hw-08-4.15",
+    "version": "1.0.0",
+    "description": "",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "@pnotify/core": "^5.2.0",
+        "lodash.debounce": "^4.0.8",
+        "parcel": "^2.16.4"
+    },
+    "devDependencies": {},
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Shtokalo/goit-js-hw-08-4.15.git"
+    },
+    "bugs": {
+        "url": "https://github.com/Shtokalo/goit-js-hw-08-4.15/issues"
+    },
+    "homepage": "https://github.com/Shtokalo/goit-js-hw-08-4.15#readme"
+}

@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 40px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.country-input {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.country-list {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.country-card img {
+    width: 200px;
+    margin-top: 10px;
+}
